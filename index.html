@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Designer & Animator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">AR<span class="dot">.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Interactive Design &amp; Animation</p>
+        <h1 class="hero-name reveal">
+          <span class="line">Alex</span>
+          <span class="line accent-line">Rivera</span>
+        </h1>
+        <p class="hero-tagline reveal">Designer<span class="sep">—</span>Animator<span class="sep">—</span>Creative Thinker</p>
+        <div class="hero-cta reveal">
+          <a href="#work" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+      <div class="scroll-hint reveal">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-label reveal">01 — About</div>
+        <div class="about-grid">
+          <div class="about-image-wrap reveal">
+            <div class="about-img-frame">
+              <img
+                src="https://placehold.co/480x560/111827/6366f1?text=Alex+Rivera"
+                alt="Alex Rivera portrait"
+                class="about-img"
+              />
+              <div class="img-outline"></div>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <h2 class="section-heading">Crafting stories<br/><em>through motion</em></h2>
+            <p class="body-text">
+              I'm a multidisciplinary designer who loves bringing ideas to life through motion, interaction, and visual storytelling. Currently finishing my diploma in Interactive Design and Animation.
+            </p>
+            <p class="body-text">
+              My work lives at the intersection of design and technology — whether that's a kinetic brand identity, a fluid UI, or an immersive 3D world.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-num">6+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">3</span>
+                <span class="stat-label">Years Study</span>
+              </div>
+              <div class="stat">
+                <span class="stat-num">7</span>
+                <span class="stat-label">Tools</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WORK ===================== -->
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-label reveal">02 — Work</div>
+        <h2 class="section-heading reveal">Selected<br/><em>Projects</em></h2>
+        <div class="projects-grid">
+
+          <article class="project-card reveal" data-index="0">
+            <div class="card-image-wrap">
+              <img src="https://placehold.co/600x400/1e293b/6366f1?text=Cafe+Luna" alt="Brand Identity — Cafe Luna" class="card-img" />
+              <div class="card-overlay">
+                <span class="card-cta">View Project →</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Branding</span>
+              <h3 class="card-title">Brand Identity — Cafe Luna</h3>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-index="1">
+            <div class="card-image-wrap">
+              <img src="https://placehold.co/600x400/1e293b/818cf8?text=Motion+Reel" alt="Motion Reel 2025" class="card-img" />
+              <div class="card-overlay">
+                <span class="card-cta">View Project →</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Animation</span>
+              <h3 class="card-title">Motion Reel 2025</h3>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-index="2">
+            <div class="card-image-wrap">
+              <img src="https://placehold.co/600x400/1e293b/6366f1?text=Fitness+App" alt="UI Concept — Fitness App" class="card-img" />
+              <div class="card-overlay">
+                <span class="card-cta">View Project →</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">UI Design</span>
+              <h3 class="card-title">UI Concept — Fitness App</h3>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-index="3">
+            <div class="card-image-wrap">
+              <img src="https://placehold.co/600x400/1e293b/818cf8?text=3D+Character" alt="3D Character Design" class="card-img" />
+              <div class="card-overlay">
+                <span class="card-cta">View Project →</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">3D</span>
+              <h3 class="card-title">3D Character Design</h3>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-index="4">
+            <div class="card-image-wrap">
+              <img src="https://placehold.co/600x400/1e293b/6366f1?text=Poster+Series" alt="Event Poster Series" class="card-img" />
+              <div class="card-overlay">
+                <span class="card-cta">View Project →</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Print</span>
+              <h3 class="card-title">Event Poster Series</h3>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-index="5">
+            <div class="card-image-wrap">
+              <img src="https://placehold.co/600x400/1e293b/818cf8?text=Infographic" alt="Interactive Infographic" class="card-img" />
+              <div class="card-overlay">
+                <span class="card-cta">View Project →</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Interactive</span>
+              <h3 class="card-title">Interactive Infographic</h3>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-label reveal">03 — Skills</div>
+        <h2 class="section-heading reveal">Tools &amp;<br/><em>Craft</em></h2>
+        <div class="skills-wrap reveal">
+          <div class="skill-tag">Figma</div>
+          <div class="skill-tag">After Effects</div>
+          <div class="skill-tag">Photoshop</div>
+          <div class="skill-tag">Illustrator</div>
+          <div class="skill-tag">Blender</div>
+          <div class="skill-tag">HTML / CSS</div>
+          <div class="skill-tag">Premiere Pro</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-label reveal">04 — Contact</div>
+        <div class="contact-inner reveal">
+          <h2 class="contact-heading">Let's make<br/><em>something great.</em></h2>
+          <p class="body-text contact-sub">Open to freelance, collaborations, and full-time opportunities.</p>
+          <a href="mailto:alex@example.com" class="btn btn-primary btn-large">Say Hello →</a>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Behance">Behance</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="nav-logo">AR<span class="dot">.</span></span>
+      <p class="footer-copy">© 2025 Alex Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
